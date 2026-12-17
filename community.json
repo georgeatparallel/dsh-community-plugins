@@ -2152,6 +2152,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-parallel-web-search",
+    "name": "Parallel 网页搜索与读取",
+    "nameEn": "Parallel Web Search and Fetch",
+    "author": "Parallel Web",
+    "description": "用 Parallel 搜索网页、读取公开网页和 PDF，无需 API 密钥即可在限额内使用。安装后保留现有设置，可分别为 web_search 和 web_fetch 选择 Parallel。Web 和桌面端还可按需加载 Parallel MCP 工具。使用时会将查询、网址或任务内容发送给 Parallel，请勿提交敏感信息。深度研究和定期监控需通过 OAuth 登录或设置 PARALLEL_API_KEY，账号用量可能收费。退出登录或卸载插件后，监控仍会运行，请先取消不再需要的监控。仅支持 DSH 0.3.0-rc.2 和 0.3.0-rc.3。",
+    "descriptionEn": "Search the web and read public pages and PDFs with Parallel. No API key is needed within free usage limits. Installation keeps your current providers. You can select Parallel separately for web_search and web_fetch. Web and Desktop also load Parallel MCP tools on demand. Requests send queries, URLs or task inputs to Parallel, so keep sensitive data out. Deep research and recurring monitors require OAuth or PARALLEL_API_KEY. Account usage may incur charges. Monitors keep running after sign-out or uninstall, so cancel unwanted monitors first. Supports DSH 0.3.0-rc.2 and 0.3.0-rc.3 only.",
+    "repo": "https://github.com/parallel-web/parallel-npm-packages/tree/main/packages/dsh-web-search",
+    "npm": "@parallel-web/dsh-web-search",
+    "version": "0.1.0",
+    "category": "tools",
+    "subcategory": "api"
+  },
+  {
     "id": "dsh-param-repair",
     "name": "参数映射与修复",
     "nameEn": "Parameter Mapping & Repair",
